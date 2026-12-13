@@ -1,0 +1,16 @@
+<resources>
+    <style name="Base.Theme.Carweb" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_primary_container</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorSurfaceVariant">@color/surface_container_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        <item name="colorOutlineVariant">@color/outline_light</item>
+        <item name="android:windowBackground">@color/surface_light</item>
+    </style>
+
+    <style name="Theme.Carweb" parent="Base.Theme.Carweb" />
+</resources>
